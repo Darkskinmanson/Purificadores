@@ -1,0 +1,177 @@
+
+/*tablet*/
+@media (max-width: 768px) {
+
+    /* Header en columna */
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0;
+        gap: 10px;
+    }
+
+    /* Título más pequeño */
+    .header h1 {
+        font-size: 1.6rem;
+        margin: 0;
+    }
+
+    /* Menú centrado */
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 5px;
+    }
+
+    .menu a {
+        margin: 0;
+        display: inline-block;
+        font-size: 1.1rem;
+    }
+
+    /* Iconos más pequeños */
+    .botonlogo img,
+    .carrocompras img,
+    .perfil img {
+        height: 80px;
+    }
+    .presentacion {
+        padding: 20px;
+    }
+
+    .contenido_principal {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .contenido_principal img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .presentacion_texto h2 {
+        font-size: 1.6rem;
+    }
+
+    .presentacion_texto2 {
+        font-size: 1.1rem;
+        padding: 0 20px;
+    }
+    .infoadicional {
+        padding: 20px 10px;
+    }
+
+    .infoadicional .slider {
+    width: 100%;
+    max-width: 1000px;   /* tamaño máximo */
+    margin-left: 0;       /* lo pega a la izquierda */
+    margin-right: auto;   /* opcional, mantiene margen derecho automático */
+    overflow: hidden;
+    }
+
+    .infoadicional .slider ul li {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 25px 10px;
+    }
+
+    .infoadicional .slider ul li img {
+        width: 160px;
+        height: auto;
+    }
+
+    .slider .texto {
+        max-width: 450px;
+        margin: auto;
+    }
+
+    .slider .texto h2 {
+        font-size: 1.5rem;
+    }
+
+    .slider .texto p {
+        font-size: 1.1rem;
+    }
+}
+
+/* telefono */
+@media (max-width: 480px) {
+
+    /* Header completamente vertical */
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0;
+        gap: 8px;
+    }
+
+    /* Título más pequeño */
+    .header h1 {
+        font-size: 1.3rem;
+    }
+
+    /* Menú en columna */
+    .menu {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .menu a {
+        margin: 0;
+        font-size: 1.1rem;
+        padding: 5px 0;
+    }
+
+    /* Iconos más pequeños */
+    .botonlogo img,
+    .carrocompras img,
+    .perfil img {
+        height: 60px;
+    }
+
+    .infoadicional {
+        padding: 15px 0;
+    }
+
+    .infoadicional .slider {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .infoadicional .slider ul li {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 20px 5px;
+    }
+
+    .infoadicional .slider ul li img {
+        width: 120px;
+        height: auto;
+        right: 2000px;
+    }
+
+    .slider .texto {
+        max-width: 290px;
+        margin: auto;
+    }
+
+    .slider .texto h2 {
+        font-size: 1.3rem;
+    }
+
+    .slider .texto p {
+        font-size: 1rem;
+    }
+    body{
+        margin: 0;
+        padding: 0;
+    }
+}

@@ -1,0 +1,195 @@
+body { 
+    font-family: "Segoe UI", Arial, sans-serif; 
+    margin: 0; 
+    background-color: #FFFFFF; 
+}
+
+.header { 
+    display: flex; 
+    align-items: center; 
+    background-color: #222430; 
+    color: #F5F5DC; 
+}
+
+.botonlogo { 
+    background: transparent; 
+    border: none; 
+    padding: 0; 
+}
+
+.carrocompras { 
+    margin-left: auto; 
+    background: transparent; 
+    border: none; 
+    padding: 0 1rem; 
+    cursor: pointer; 
+}
+
+.perfil { 
+    background: transparent; 
+    border: none; 
+    padding: 0 2rem; 
+}
+
+.menu a { 
+    color: rgb(255, 255, 255); 
+    text-decoration: none; 
+    margin: 0 2rem; 
+    font-family: 'Times New Roman', Times, serif; 
+}
+
+.menu a:hover { 
+    color: #467957; 
+}
+
+.productos { 
+    display: flex; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    gap: 60px; 
+    padding: 40px 20px; 
+    background-color: #FFFFFF; 
+}
+
+.producto { 
+    background-color: #F5F5DC; 
+    border-radius: 8px; 
+    box-shadow: 10px 15px 10px rgba(0, 0, 0, 0.1); 
+    width: 300px; 
+    padding: 15px; 
+    text-align: center; 
+    min-height: 420px; 
+    transition: transform 0.3s; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
+    align-items: center; 
+}
+
+.producto:hover { 
+    transform: scale(1.05); 
+    background-color: #65727c; 
+}
+
+.redes { 
+    display: flex; 
+    gap: 20px; 
+    justify-content: center; 
+    align-items: center; 
+}
+
+.footer { 
+    text-align: center; 
+    background-color: #CBC6BE; 
+    color: #222430; 
+    padding: 30px 0;
+    font-family: serif; 
+}
+
+.btn-agregar {
+    background-color: #467957;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+.btn-agregar:hover {
+    background-color: #2d5038;
+}
+
+/* Burbuja roja de cantidad de productos */
+.badge {
+    position: absolute;
+    top: -5px;      /* Ajustado para subir la burbuja */
+    right: -10px;   /* Ajustado para moverla a la derecha */
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Fondo oscuro detrás del panel del carrito */
+.modal-carrito {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    z-index: 1000;
+    display: flex;
+    justify-content: flex-end; /* Mantiene el panel pegado a la derecha */
+}
+
+/* ESTA CLASE ES VITAL PARA EL JAVASCRIPT */
+.modal-carrito.oculto, .oculto {
+    display: none !important; 
+}
+
+/* Panel blanco lateral */
+.contenido-carrito {
+    background-color: white;
+    width: 350px;
+    height: 100%;
+    padding: 20px;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    overflow-y: auto;
+    position: relative;
+    color: #222430;
+}
+
+.cerrar-carrito {
+    font-size: 30px;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: #333;
+}
+
+.item-carrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+.btn-eliminar {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.total-carrito {
+    font-size: 1.2rem;
+    margin-top: 20px;
+    text-align: right;
+}
+
+.btn-pagar {
+    background-color: #222430;
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    margin-top: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-pagar:hover {
+    background-color: #467957;
+}

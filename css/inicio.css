@@ -1,0 +1,71 @@
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #222430;
+    color: #F5F5DC;
+}
+.botonlogo {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+.carrocompras {
+    margin-left: auto; 
+    background: transparent;
+    border: none;
+    padding: 0 1rem;
+}
+.perfil {
+    background: transparent;
+    border: none;
+    padding: 0 2rem;
+}
+.menu a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 0 2rem; 
+    font-family: 'Times New Roman', Times, serif;
+}
+.menu a:hover {
+    color: #467957;
+}
+.presentacion {
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    background-color: #1C224B;
+    color: white;
+    
+}
+.presentacion .contenido_principal {
+    display: flex;
+    align-items: center;   /* Alinea todos los elementos*/
+    gap: 40px;             /* Espacio entre el logo y texo*/
+}
+.presentacion_texto {
+    max-width: 500px; /* Para que el texto no se haga muy ancho */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+.presentacion_texto2{
+    max-width: 400px; /* Para que el texto no se haga muy ancho */
+    font-family: Arial, initial, sans-serif;
+}
+.footer {
+    text-align: center;
+    background-color: #CBC6BE;
+    color: #222430;
+    padding: 30px 0;
+    font-family: serif;
+}
+.redes {
+    display: flex;
+    gap: 20px; /* separa automáticamente los iconos */
+    justify-content: center; /* centra los iconos en el footer */
+    align-items: center; /* alinea verticalmente */
+}
+body { /* Estructura Definida al cuerpo*/
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background-color: #fafafa;
+}

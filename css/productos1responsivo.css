@@ -1,0 +1,75 @@
+/*tablet*/
+@media (max-width: 768px) {
+
+    /* Header en columna */
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0;
+        gap: 10px;
+    }
+
+    /* Título más pequeño */
+    .header h1 {
+        font-size: 1.6rem;
+        margin: 0;
+    }
+
+    /* Menú centrado */
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+        gap: 5px;
+    }
+
+    .menu a {
+        margin: 0;
+        display: inline-block;
+        font-size: 1.1rem;
+    }
+
+    /* Iconos más pequeños */
+    .botonlogo img,
+    .carrocompras img,
+    .perfil img {
+        height: 80px;
+    }
+}
+/* telefono */
+@media (max-width: 480px) {
+
+    /* Header completamente vertical */
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 1rem 0;
+        gap: 8px;
+    }
+
+    /* Título más pequeño */
+    .header h1 {
+        font-size: 1.3rem;
+    }
+
+    /* Menú en columna */
+    .menu {
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .menu a {
+        margin: 0;
+        font-size: 1.1rem;
+        padding: 5px 0;
+    }
+
+    /* Iconos más pequeños */
+    .botonlogo img,
+    .carrocompras img,
+    .perfil img {
+        height: 60px;
+    }
+}

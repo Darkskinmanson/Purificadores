@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sensores</title>
+    <link rel="stylesheet" href="css/productos2.css">
+    <link rel="stylesheet" href="css/productos2responsivo.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="botonlogo"><img src="imag/logo2.png" alt="logo" height="100px"></a>
+        <h1>EcoAir</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a> 
+            <a href="productos.html">Purificadores</a>
+            <a href="productos2.html">Sensores</a>
+        </nav>
+        <!-- Ícono del carrito actualizado con contador -->
+        <a href="#" class="carrocompras" id="abrir-carrito">
+            <div style="position: relative; display: inline-block;">
+                <img src="imag/carrooo.png" alt="carritocompras" height="75px">
+                <span id="contador-carrito" class="badge">0</span>
+            </div>
+        </a> 
+        <a href="registro.html" class="perfil"><img src="imag/usuarioooooo.jpg" alt="perfil" height="75px"></a>
+    </header>
+
+    <section class="productos">
+        <div class="producto">
+            <img src="imag/Sensor DHT11 temperatura y humedad.jpg" alt="Producto 1" width="300px" height="300px">
+            <h3>Sensor DHT11 temperatura y humedad</h3>
+            <p>Mide temperatura y humedad ambiental Precio: $80 MXN</p>
+            <button class="btn-agregar" data-id="s1" data-nombre="Sensor DHT11" data-precio="80">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="imag/Sensor ultrasónico HC-SR04.jpg" alt="Producto 2" width="300px" height="300px">
+            <h3>Sensor ultrasónico HC-SR04</h3>
+            <p>Mide distancia sin contacto Precio: $50 MXN</p>
+            <button class="btn-agregar" data-id="s2" data-nombre="Sensor HC-SR04" data-precio="50">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="imag/Sensor de temperatura LM35.webp" alt="Producto 3" width="300px" height="300px">
+            <h3>Sensor de temperatura LM35</h3>
+            <p>Entrega voltaje proporcional a la temperatura Precio: $40 MXN</p>
+            <button class="btn-agregar" data-id="s3" data-nombre="Sensor LM35" data-precio="40">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="imag/Sensor de temperatura y humedad DHT22.jpg" alt="Producto 4" width="300px" height="300px">
+            <h3>Sensor de temperatura y humedad DHT22</h3>
+            <p>Más preciso que DHT11 Precio: $280 MXN</p>
+            <button class="btn-agregar" data-id="s4" data-nombre="Sensor DHT22" data-precio="280">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="imag/Sensor de temperatura impermeable DS18B20.jpg" alt="Producto 5" width="300px" height="300px">
+            <h3>Sensor impermeable DS18B20</h3>
+            <p>Ideal para líquidos o exteriores Precio: $90 MXN</p>
+            <button class="btn-agregar" data-id="s5" data-nombre="Sensor DS18B20" data-precio="90">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="imag/Sensor de humedad de suelo.jpg" alt="Producto 6" width="300px" height="300px">
+            <h3>Sensor de humedad de suelo</h3>
+            <p>Detecta humedad en tierra Precio: $85 MXN</p>
+            <button class="btn-agregar" data-id="s6" data-nombre="Sensor Humedad Suelo" data-precio="85">Agregar al carrito</button>
+        </div>
+    </section>
+
+    <!-- VENTANA DEL CARRITO (MODAL) -->
+    <div id="ventana-carrito" class="modal-carrito oculto">
+        <div class="contenido-carrito">
+            <span class="cerrar-carrito" id="cerrar-carrito">&times;</span>
+            <h2>Tu Carrito</h2>
+            <div id="lista-carrito">
+                <p>El carrito está vacío.</p>
+            </div>
+            <div class="total-carrito">
+                <strong>Total: $<span id="precio-total">0</span> MXN</strong>
+            </div>
+            <button class="btn-pagar" id="btn-vaciar">Vaciar Carrito</button>
+        </div>
+    </div>
+
+     <footer class="footer">
+        <div class="redes">
+            <h3>SIGUENOS EN:</h3>
+            <a href="#" target="_blank"><img src="imag/ig.png" height="30"></a>
+            <a href="#" target="_blank"><img src="imag/yt.png" height="30"></a>
+            <a href="#" target="_blank"><img src="imag/face.png" height="30"></a> 
+        </div>
+        <div class="info">
+            <p>Av. Estanislao Ramírez Ruíz 301, Col. Ampliación Selene Tláhuac,<br>Tláhuac, 13430, CDMX.</p>
+            <p>Tel.+52 55 1234 5678<br>Contacto: contacto@aireinteligente.com</p>
+        </div>
+    </footer>
+
+    <!-- JS compartido -->
+    <script src="js/carrito.js"></script>
+</body>
+</html>

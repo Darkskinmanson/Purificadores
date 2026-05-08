@@ -1,0 +1,109 @@
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #222430;
+    color: #F5F5DC;
+}
+.botonlogo {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+.carrocompras {
+    margin-left: auto; 
+    background: transparent;
+    border: none;
+    padding: 0 1rem;
+}
+.perfil {
+    background: transparent;
+    border: none;
+    padding: 0 2rem;
+}
+.menu a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    margin: 0 2rem; 
+    font-family: 'Times New Roman', Times, serif;
+}
+.menu a:hover {
+    color: #467957;
+}
+.footer {
+    text-align: center;
+    background-color: #CBC6BE;
+    color: #222430;
+    padding: 50px 0;
+    font-family: serif;
+}
+.redes {
+    display: flex;
+    gap: 20px; /* separa automáticamente los iconos */
+    justify-content: center; /* centra los iconos en el footer */
+    align-items: center; /* alinea verticalmente */
+}
+body { /* Estructura Definida al cuerpo*/
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background-color: #FFFFFF;
+}
+body {
+    background: #FFFFFF;
+}
+
+.form-register {
+    width: 400px;
+    background: #222430;
+    padding: 30px;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom:70px ;
+    border-radius: 4px;
+    font-family: 'Calibri';
+    color: white;
+    box-shadow: 7px 13px 37px #000;
+}
+
+.form-register h4 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.controls {
+    width: 100%;
+    background: #24303c;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    border: 1px solid #0a0a0a;
+    font-family: 'Calibri';
+    font-size: 18px;
+    color: white;
+}
+
+.form-register p {
+    height: 40px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 40px;
+}
+
+.form-register a {
+    color: white;
+    text-decoration: none;
+}
+
+.form-register a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.form-register .botons {
+    width: 100%;
+    background: #1f53c5;
+    border: none;
+    padding: 12px;
+    color: white;
+    margin: 16px 0;
+    font-size: 16px;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purificadores</title>
+    <link rel="stylesheet" href="css/productos1.css">
+    <link rel="stylesheet" href="css/productos1responsivo.css">
+</head>
+<body>
+
+    <header class="header"> <!--Encabezado-->
+        <a href="index.html" class="botonlogo"><img src="imag/logo2.png" alt="logo" height="100px"></a>
+        <h1>EcoAir</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a> 
+            <a href="productos.html">Purificadores</a>
+            <a href="productos2.html">Sensores</a>
+        </nav>
+        
+        <!-- Ícono del carrito con contador -->
+        <a href="#" class="carrocompras" id="abrir-carrito">
+            <div style="position: relative; display: inline-block;">
+                <img src="imag/carrooo.png" alt="carritocompras" height="75px">
+                <span id="contador-carrito" class="badge">0</span>
+            </div>
+        </a> 
+        <a href="registro.html" class="perfil"><img src="imag/usuarioooooo.jpg" alt="perfil" height="75px"></a>
+    </header>
+
+    <section class="productos"> <!--Seccion de productos-->
+
+        <div class="producto">
+            <a href="https://es.uline.mx/..."></a>
+            <img src="imag/Xiaomi Mi Air Purifier.webp" alt="Producto 1" width="300px" height="300px">
+            <h3>Xiaomi Mi Air Purifier</h3>
+            <p>Es un purificador inteligente que tiene sensor de calidad del aire y se puede controlar desde el celular. PRECIO aprox:$4,999 MXN</p>
+            <button class="btn-agregar" data-id="1" data-nombre="Xiaomi Mi Air Purifier" data-precio="4999">Agregar al carrito</button>
+        </div>
+
+        <div class="producto"> 
+            <a href="https://www.amazon.com.mx/..."></a>
+            <img src="imag/Levoit Core 300.png" alt="Producto 2" width="300px" height="300px">
+            <h3>Levoit Core 300</h3>
+            <p>Es un purificador compacto ideal para recámaras. Es silencioso y fácil de usar. PRECIO aprox:$2,099 MXN</p>
+            <button class="btn-agregar" data-id="2" data-nombre="Levoit Core 300" data-precio="2099">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <a href="https://www.philips.com.mx/..."></a>
+            <img src="imag/Philips AC288910.jpg" alt="Producto 3" width="300px" height="300px">
+            <h3>Philips AC2889/10</h3>
+            <p>Tiene sensores inteligentes que detectan la contaminación del aire en tiempo real. PRECIO aprox:$11,000 MXN</p>
+            <button class="btn-agregar" data-id="3" data-nombre="Philips AC2889/10" data-precio="11000">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <a href="https://www.mi.com/mx/..."></a>
+            <img src="imag/Xiaomi Air Purifier 4 Compact1.png" alt="Producto 4" width="300px" height="300px">
+            <h3>Xiaomi Air Purifier 4 Compact</h3>
+            <p>Es una versión más pequeña, perfecta para espacios reducidos. PRECIO aprox:$2,499 MXN</p>
+            <button class="btn-agregar" data-id="4" data-nombre="Xiaomi Air Purifier 4 Compact" data-precio="2499">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <a href="https://www.amazon.com.mx/..."></a>
+            <img src="imag/Goveelife Smart Air Purifier.webp" alt="Producto 5" width="300px" height="300px">
+            <h3>Goveelife Smart Air Purifier</h3>
+            <p>Tiene sensores y modos automáticos para ajustar la limpieza del aire. PRECIO aprox:$2,300 MXN</p>
+            <button class="btn-agregar" data-id="5" data-nombre="Goveelife Smart Air Purifier" data-precio="2300">Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <a href="https://www.dyson.com.mx/..."></a>
+            <img src="imag/Dyson Hot+Cool HP07.jpg" alt="Producto 6" width="300px" height="300px">
+            <h3>Dyson Hot+Cool HP07</h3>
+            <p>Además de purificar el aire, también funciona como ventilador y calefactor. Es muy moderno y tiene sensores avanzados. PRECIO aprox:$14,000 MXN</p>
+            <button class="btn-agregar" data-id="6" data-nombre="Dyson Hot+Cool HP07" data-precio="14000">Agregar al carrito</button>
+        </div> 
+    </section>
+
+    <!-- VENTANA DEL CARRITO (MODAL) -->
+    <div id="ventana-carrito" class="modal-carrito oculto">
+        <div class="contenido-carrito">
+            <span class="cerrar-carrito" id="cerrar-carrito">&times;</span>
+            <h2>Tu Carrito</h2>
+            <div id="lista-carrito">
+                <!-- Aquí se inyectarán los productos con JS -->
+                <p>El carrito está vacío.</p>
+            </div>
+            <div class="total-carrito">
+                <strong>Total: $<span id="precio-total">0</span> MXN</strong>
+            </div>
+            <button class="btn-pagar" id="btn-vaciar">Vaciar Carrito</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="redes">
+            <h3>SIGUENOS EN:</h3>
+            <a href="#" target="_blank"><img src="imag/ig.png" height="30"></a>
+            <a href="#" target="_blank"><img src="imag/yt.png" height="30"></a>
+            <a href="#" target="_blank"><img src="imag/face.png" height="30"></a> 
+        </div>
+        <div class="info">
+            <p>Av. Estanislao Ramírez Ruíz 301, Col. Ampliación Selene Tláhuac,<br>Tláhuac, 13430, CDMX.</p>
+            <p>Tel.+52 55 1234 5678<br>Contacto: contacto@aireinteligente.com</p>
+        </div>
+    </footer>
+
+    <!-- Script del carrito -->
+    <script src="js/carrito.js"></script>
+</body>
+</html>
